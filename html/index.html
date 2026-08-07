@@ -1,94 +1,121 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8"> 
-     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>tags</title>
-    
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, sans-serif;
+
+        }
+
+        body{
+            background:black;
+            color:white;
+        }
+
+        header{
+            background:tomato;
+            color:black;
+            text-align:center;
+            padding:20px;
+        }
+
+        .header-p{
+            text-align:left;
+            margin-top:15px;
+            font-size:22px;
+            color:white;
+        }
+
+        h2{
+            text-align:center;
+            color:deepskyblue;
+            margin:20px 0;
+        }
+
+        p{
+            text-align:center;
+            font-size:20px;
+            line-height:1.6;
+            padding:0 20px;
+        }
+
+        img{
+            display:block;
+            width:80%;
+            max-width:700px;
+            height:300px;
+            object-fit:cover;
+            margin:30px auto;
+            border-radius:15px;
+            border:3px solid white;
+        }
+
+        nav{
+            text-align:center;
+            margin:30px;
+        }
+
+        a{
+            text-decoration:none;
+            background:green;
+            color:white;
+            padding:12px 25px;
+            border-radius:30px;
+        }
+
+        footer{
+            background:blue;
+            text-align:center;
+            padding:20px;
+            margin-top:30px;
+        }
+    </style>
+
 </head>
 <body>
-    <header>
-<h1 style="color:white; background-color: blue;">zaid webpage to show the use of tags</h1>
-<p style="text-align: center; font-size: 30px;">am gonn show the html tags i leaned it the lects from eng.sewar</p>
+<h2 style="color: goldenrod; font-weight: bold; width: 100%; 
+height: 100px ; text-align: center; font-style: italic;">saved</h2>
+<header>
+    <h1>Zaid's Website</h1>
 
-    </header>
-    <main>
-<section>
-    <hr style="color: blue; align: center; "/>
-<h1>this is the main where i will show an imge and write a paragraph under it </h1>
-<img style="width: 100%; height: 900px;" src="../public img/images.jfif" alt="this is imge"/>
-<p>first i though that ai will replace me in my work 
-    but now i have a defrent view about it
-</p>
+    <p class="header-p">
+        This page demonstrates HTML and internal CSS.
+    </p>
+</header>
 
-</section>
+<main>
+    <section>
 
-<span style="background-color: black; color: white; width: 50%;"> Lorem ipsum dolor sit amet consectetur
-     adipisicing elit. Obcaecati voluptate, fugiat quam officia 
-     provident non sequi quos ipsum ratione accusamus aspernatur
-      doloremque voluptatibus iusto numquam eos fuga itaque 
-      rem perferendis.</span>
+        <h2>About Us</h2>
 
+        <p>
+            Hi! I'm Zaid and this is my journey of learning HTML and CSS.
+            Lorem ipsum dolor sit amet consectetur adipisicing elit.
+            Obcaecati voluptate, fugiat quam officia provident non sequi
+            quos ipsum ratione accusamus aspernatur doloremque voluptatibus
+            iusto numquam eos fuga itaque rem perferendis.
+        </p>
 
-    </main>
-<form>
-    <h3>registar</h3>
-    
-    <label>name(full name)</label>
-    <input type=" text" name="name(full name)"/>
-    <br/>
-    <dev>
-<lable>email</lable>
-<input type="email"/>
-    </dev>
-    <br/>
-    <dev>
-        <lable>phone number</lable>
-        <input type="tel"/>
+        <img src="../public img/images.jfif" alt="Image">
 
-    </dev>
-    <br/>
+    </section>
 
-<h3>hobbies</h3>
-<label  style="font-size: 35px;color: blue;">swim</label>
-<input style= "height: 35px; width: 35px;" type="checkbox" name="hoppy"id="swim" value="swim" />
-<br/>
-<label style="font-size: 35px;color: blue;" for="read">read</label>
-<input style= "height: 35px; width: 35px;" type="checkbox" name="hoppy"id="read"value="read"/>
-<br/>
-<label style="font-size: 35px;color: blue;" for="gaming">gaming</label>
-<input style= "height: 35px; width: 35px;" type="checkbox" name="hoppy"id="gaming"value="gaming"/>
-<br/>
-<label style="font-size: 35px;color: blue;" for="time">time</label>
-<input style= "height: 35px; width: 35px;" type="time" name="time"/>
-<br/>   
-<label style="font-size: 35px;color: blue;" for="date">date</label>
-<input style= "height: 35px; width: 35px;" type="date" name="date"/>
-<br/>
-<label style="font-size: 35px;color: blue;" for="color">color</label>
-<input style= "height: 35px; width: 35px;" type="color" name="color"/>
-<br/>
-<label style="font-size: 35px;color: blue;" for="age">age</label>
-<input type="number" name="age"/>
-<br/>
-<label style="font-size: 35px;color: blue;" for="country">country</label>
-<select name="country" id="">
-    <option value="usa">USA</option>
-    <option value="canada">Canada</option>
-    <option value="uk">UK</option>
-</select>
-    
-    <button>submit </button>
+    <nav>
+        <a href="about us.html">Go to Contact Page</a>
+    </nav>
 
-</form>
-    <footer style="background-color: blue; color: white; text-align: center;">
+</main>
 
-<dev>
+<footer>
+    <p>copy; 2026 Zaid</p>
+</footer>
 
-<h3>resource</h3>
-<p>my thoughts only</p>
-</dev>
-
-    </footer>
 </body>
 </html>
