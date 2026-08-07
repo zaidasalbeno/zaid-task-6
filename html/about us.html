@@ -3,112 +3,148 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>about us</title>
-    
+    <title>Contact Us</title>
+
     <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, sans-serif;
+        }
 
-header{
-    background-color: rgb(255, 0, 0);
-    color: rgb(0, 0, 0);
-    text-align: center;
-    padding: 20px;
-}
+        body{
+            background:black;
+            color:white;
+        }
 
-.header-p{
-    text-align: left;
-    padding: 20px;
-    font-size: 30px;
-    color: white;
-   
-}
+        header{
+            background:tomato;
+            text-align:center;
+            padding:20px;
+            color:black;
+        }
 
-h2{
-    text-align: center;
-    font-size: 30px;
-    color: blue;
-    background-color: black;
-    padding: 10px;
-}
+        h2{
+            text-align:center;
+            color:deepskyblue;
+            margin:20px 0;
+        }
 
-p{
-    text-align: center;
-    font-size: 30px;
-   
-    color: white;
-}
+        p{
+            text-align:center;
+            margin-bottom:20px;
+        }
 
-img{
-    width: 100%;
-    height: 200px;
-   
-}
+        form{
+            width:450px;
+            max-width:90%;
+            margin:20px auto;
+            background:#222;
+            padding:25px;
+            border-radius:15px;
+            border:2px solid white;
+        }
 
-label{
-    font-size: 30px;
-    color: white;
-    background-color: grey;
-    padding: 5px;
-    border: 2px solid white;
-    
-}
+        label{
+            display:block;
+            margin-top:15px;
+            margin-bottom:5px;
+            font-size:18px;
+        }
 
-input{
-    font-size: 20px;
-    padding: 5px;
-   
-    color: green;
-}
+        input{
+            width:100%;
+            padding:10px;
+            font-size:18px;
+            border:none;
+            border-radius:8px;
+        }
 
-button{
-    font-size: 20px;
-    padding: 5px 10px;
-    color: white;
-    background-color: green;
-    border: 2px solid white;
+        .buttons{
+            text-align:center;
+            margin-top:20px;
+        }
 
-    border-radius: 50px;
-}
+        button{
+            padding:10px 20px;
+            border:none;
+            border-radius:30px;
+            color:white;
+            cursor:pointer;
+            margin:5px;
+            font-size:18px;
+        }
 
-footer{
-    background-color: blue;
-    padding: 10px;
-}
+        .submit{
+            background:green;
+        }
+
+        .reset{
+            background:red;
+        }
+
+        nav{
+            text-align:center;
+            margin:25px;
+        }
+
+        a{
+            text-decoration:none;
+            color:white;
+            background:blue;
+            padding:10px 20px;
+            border-radius:25px;
+        }
+
+        footer{
+            background:blue;
+            text-align:center;
+            padding:20px;
+            margin-top:30px;
+        }
     </style>
+
 </head>
 <body>
-    <header>
-        <h1>zaid webpage to show the use of tags</h1>
-        <p class="header-p">this the page where am gonna use internal styling 
-            cuz the previous page was using inline styling</p>
-    </header>
-   <main style="background-color: black; ">
-    <section>
-        <h2>about us</h2>
-        <p>am zaid and this is my journey in learning html styling for now
-            am just gonna paste the lorim text hahaha 
-            lorem ipsum dolor sit amet consectetur adipisicing elit.
-            Obcaecati voluptate, fugiat quam officia provident non sequi
-             quos ipsum ratione accusamus
-        </p>
-        <img src="../public img/images.jfif" alt="this is imge"/>
-</section>
-<br/>
-<hr>
-<section >
-    <h2>contact us</h2>
-    <p>if you want to contact us please fill the form below</p>
+
+<header>
+    <h1>Contact Us</h1>
+</header>
+
+<main>
+
+    <h2>Get In Touch</h2>
+
+    <p>Please fill out the form below.</p>
+
     <form>
-<label>name</label>
-<input type="text" name="name"/>
-<br/>
-<label>email</label>
-<input type="email" name="email"/>
-<button type="submit">submit</button>
-</form>
-</section>
-    </main>
+
+        <label for="name">Full Name</label>
+        <input type="text" id="name" name="name" placeholder="Enter your full name">
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="Enter your email">
+
+        <label for="phone">Phone Number</label>
+        <input type="tel" id="phone" name="phone" placeholder="Enter your phone number">
+
+        <div class="buttons">
+            <button class="submit" type="submit">Submit</button>
+            <button class="reset" type="reset">Reset</button>
+        </div>
+
+    </form>
+
+    <nav>
+        <a href="index.html">Back to About Page</a>
+    </nav>
+
+</main>
+
 <footer>
-    <p>copyright zaid 7/8/2026 4:15 am</p>
+    <p>&copy; 2026 Zaid</p>
 </footer>
+
 </body>
 </html>
